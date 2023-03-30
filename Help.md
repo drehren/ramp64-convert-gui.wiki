@@ -1,28 +1,15 @@
-# RaMp64 Convert GUI
-
-A minimal GUI application to convert between libretro's Mupen64-Plus core save files (SRM) and "native" ones (EEPROM, SRAM, FlashRAM, and Controller Packs).
-
-
-## Usage TL;DR
-
-1. `File` > `Add File` and/or `File` > `Add Directory` to load save files
-2. (Optional) Specify Output Folder by clicking the `Select Directory...` button
-3. Press the `Validate` button (this is a "minor" validation, the conversion can still fail)
-4. Press the `Convert` button to proceed with the conversion
-
-## How-To
+# Usage
 
 ![Empty](https://user-images.githubusercontent.com/2888452/228607457-501d04e1-20d7-4254-8dc5-9fdf76dd6d08.png)
 
-
-### File Menu
+## File Menu
 
 ![File Menu](https://user-images.githubusercontent.com/2888452/228607920-f658d651-e2e4-4110-a4f8-2cea8fa42607.png)
 
 To add new files to be processed, click either `File` > `Add File` and/or `File` > `Add Directory`.
-`Add Directory` will scan files with valid extensions and add them to the list
+`Add Directory` will scan files with valid extensions and add them to the list.
 
-#### Options
+### File > Options
 
 Clicking `Options` will bring up the conversion options window. 
 
@@ -32,11 +19,11 @@ Clicking `Options` will bring up the conversion options window.
 * Swap Bytes (EEP/FlashRAM): checking this option will make swap the bytes of EPP and FlashRAM saves before writing its contents to a file.
 * Output Mupen Pack on split: checking this option will make the application to produce a single *.mpk file for each converted *.SRM file.
 
-#### Close
+### File > Close
 
-Clicking `Close` will close the application
+Clicking `Close` will close the application.
 
-### Entries Menu
+## Entries Menu
 ![Entries Menu](https://user-images.githubusercontent.com/2888452/228609535-7178f64b-b495-4137-90b7-eff91d7cbf53.png)
 
 The `Entries` menu will be enabled when at least one save file was added.
