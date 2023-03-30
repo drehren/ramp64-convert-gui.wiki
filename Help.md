@@ -1,10 +1,10 @@
-# Usage
+# Menu
 
-![Empty](https://user-images.githubusercontent.com/2888452/228607457-501d04e1-20d7-4254-8dc5-9fdf76dd6d08.png)
+![imagen](https://user-images.githubusercontent.com/2888452/228953705-417e0558-e71a-4851-bebf-c235027fafda.png)
 
-## File Menu
+## File
 
-![File Menu](https://user-images.githubusercontent.com/2888452/228607920-f658d651-e2e4-4110-a4f8-2cea8fa42607.png)
+![File](https://user-images.githubusercontent.com/2888452/228953604-59355352-6de8-4743-9b65-8b01404184c8.png)
 
 To add new files to be processed, click either `File` > `Add File` and/or `File` > `Add Directory`.
 `Add Directory` will scan files with valid extensions and add them to the list.
@@ -13,7 +13,7 @@ To add new files to be processed, click either `File` > `Add File` and/or `File`
 
 Clicking `Options` will bring up the conversion options window. 
 
-![Options](https://user-images.githubusercontent.com/2888452/228608119-3fba783d-cb6f-45fc-aa05-465bc48b1af4.png)
+![Options Window](https://user-images.githubusercontent.com/2888452/228953831-5a1fb8b0-bf31-4497-a283-bc7897933c30.png)
 
 * Overwrite Existing Files: checking this option will overwrite any existing files.
 * Swap Bytes (EEP/FlashRAM): checking this option will make swap the bytes of EPP and FlashRAM saves before writing its contents to a file.
@@ -23,23 +23,26 @@ Clicking `Options` will bring up the conversion options window.
 
 Clicking `Close` will close the application.
 
-## Entries Menu
-![Entries Menu](https://user-images.githubusercontent.com/2888452/228609535-7178f64b-b495-4137-90b7-eff91d7cbf53.png)
+## Entries
+![Entries](https://user-images.githubusercontent.com/2888452/228967705-ebc68eec-c427-4642-b47c-9d9ca6f01994.png)
 
 The `Entries` menu will be enabled when at least one save file was added.
 
 * `Select All`: will select all entries.
 * `Remove Selected`: will remove selected entries from the list.
 * `Remove All`: will remove all entries from the list.
+* `Show Invalid`: will show all currently invalid entries from the list.
+
+# App
 
 ## Entries List
 
-![Entry Selected](https://user-images.githubusercontent.com/2888452/228610010-578702e5-ed2d-4d36-9e8a-9af44822a5e4.png)
+![Entry](https://user-images.githubusercontent.com/2888452/228968062-d1bb9b25-6c46-4843-b067-25edcc12af50.png)
 
 Clicking on an entry in the list will open its options pane, where its mode and the actual save files involved in the conversion can be selected.
 
 ### Mode: Create
-![Create](https://user-images.githubusercontent.com/2888452/228610396-bb94dffb-6705-4dd8-8800-f8a1732509d5.png)
+![Create](https://user-images.githubusercontent.com/2888452/228968340-f97275d4-32ac-4e7a-8bfe-270ea72532db.png)
 
 The `Create` mode is used to produce a new SRM file, from the enabled selections in the list.
 
@@ -50,26 +53,19 @@ When using `Controller Pack` (memory packs), a Mupen Pack or any combination of 
 A `Create` entry is valid only when at least a `Battery File` or a `Controller Pack` file exist.
 
 ### Mode: Split
-![Split](https://user-images.githubusercontent.com/2888452/228611312-10b3c455-183b-4f97-8a98-300548471630.png)
+![Split](https://user-images.githubusercontent.com/2888452/228968469-eafee652-c8e4-4f09-8ada-7e58057445c6.png)
 
 The `Split` mode is used to get the "native" saves from an existing uncompressed *.SRM file.
 
 A *.SRM file is required.
 
-## Output Folder
-![Output Folder](https://user-images.githubusercontent.com/2888452/228612669-bf636768-5f39-48ce-8232-27059b87e42d.png)
+## Output Directory
+![Output Directory](https://user-images.githubusercontent.com/2888452/228968546-bcfa1567-e919-40fb-9f2c-27bfbc25c421.png)
 
 Click this button to select a directory where all generated files will be saved to.
 
-## Validate
-![Validate](https://user-images.githubusercontent.com/2888452/228612899-e6c3df30-396d-4411-a61e-65a164efe8dc.png)
-
-Click this button to perform a simple validation of the parameters for each entry. If any has an issue, it will be highlighted and shown.
-
-![Validation Message](https://user-images.githubusercontent.com/2888452/228613330-c3c096e2-7656-446c-8d15-e18bdd1ab210.png)
-
 ## Convert
-![Convert](https://user-images.githubusercontent.com/2888452/228613431-5ac713d5-ca6b-41dd-a51b-7a885b0aeba2.png)
+![Convert](https://user-images.githubusercontent.com/2888452/228968710-26bed1ec-478b-4d5c-8c02-91da8d9d2120.png)
 
 Click this button to convert all entries in the list.
 
@@ -77,11 +73,11 @@ All entries that are successfully converted will be removed from the list. Other
 
 If there are conversion errors, a message box will appear.
 
-![Conversion Error](https://user-images.githubusercontent.com/2888452/228614223-b4176720-c125-4471-bb7f-4a67b1e41667.png)
+![Could Not Complete Conversion](https://user-images.githubusercontent.com/2888452/228969026-2f0d4478-516d-4939-bf5a-0b5a0600a724.png)
 
 Then, when at least a successful conversion happens, a message box with some details will appear.
 
-![Successful Conversion](https://user-images.githubusercontent.com/2888452/228614406-653b3c02-c1fc-48de-b529-1aed245bf2c8.png)
+![Successful Conversion](https://user-images.githubusercontent.com/2888452/228969113-999434ee-64f3-4732-9f94-7d6f008ebc97.png)
 
 
 
